@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brushmasterpp.github.io/brush-masters-professional-painting/sitemap.xml
