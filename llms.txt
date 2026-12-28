@@ -1,0 +1,28 @@
+# Brush Masters Guide
+
+> Painting and epoxy planning guide for Orlando and Seminole County, run by Brush Masters Professional Painters. Official website: https://brushmasterpp.com/
+
+Phone: 407-403-2821
+
+## Pages
+
+- [Home](https://brushmasterpp.github.io/brush-masters-professional-painting/)
+- [Painting guide](https://brushmasterpp.github.io/brush-masters-professional-painting/painting.html)
+- [Epoxy floor guide](https://brushmasterpp.github.io/brush-masters-professional-painting/epoxy.html)
+- [Interior painting](https://brushmasterpp.github.io/brush-masters-professional-painting/interior-painting.html)
+- [Exterior painting](https://brushmasterpp.github.io/brush-masters-professional-painting/exterior-painting.html)
+- [Cabinet painting](https://brushmasterpp.github.io/brush-masters-professional-painting/cabinet-painting.html)
+- [Commercial painting](https://brushmasterpp.github.io/brush-masters-professional-painting/commercial-painting.html)
+- [Painting subcontractor services](https://brushmasterpp.github.io/brush-masters-professional-painting/contractor-services.html)
+- [Epoxy flooring](https://brushmasterpp.github.io/brush-masters-professional-painting/epoxy-flooring.html)
+- [Commercial epoxy flooring](https://brushmasterpp.github.io/brush-masters-professional-painting/commercial-epoxy-flooring.html)
+- [Garage floor coating](https://brushmasterpp.github.io/brush-masters-professional-painting/garage-floor-coating.html)
+- [Concrete and pool deck coating](https://brushmasterpp.github.io/brush-masters-professional-painting/concrete-pool-deck-coating.html)
+- [Epoxy countertops and tables](https://brushmasterpp.github.io/brush-masters-professional-painting/epoxy-countertops-tables.html)
+- [Contact](https://brushmasterpp.github.io/brush-masters-professional-painting/contact.html)
+
+## Official website
+
+- [Home](https://brushmasterpp.com/)
+- [Services](https://brushmasterpp.com/services)
+- [Contact](https://brushmasterpp.com/contact)
